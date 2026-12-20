@@ -33,7 +33,7 @@ export function AktaPostCi() {
               />
             </div>
             <p className="mt-2 font-mono text-xs text-muted-foreground">
-              LAB #1. Problem rozpisany na ścianie, bez slajdów.
+              LAB #1, uczestnicy podczas pracy nad problemem firmy.
             </p>
 
             <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">

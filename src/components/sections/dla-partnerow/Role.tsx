@@ -20,13 +20,13 @@ export function Role() {
             <div className="relative aspect-[4/3] w-full overflow-hidden">
               <Image
                 src="/images/lab-dig-magicinfo.jpg"
-                alt="Uczestnicy POST-CI LAB w siedzibie Dolnośląskiej Izby Gospodarczej przy prezentacji MagicINFO"
+                alt="Sesja POST-CI LAB z banerem Dolnośląskiej Izby Gospodarczej, w tle ściana z karteczkami"
                 fill
                 className="object-cover"
               />
             </div>
             <p className="mt-2 font-mono text-xs text-muted-foreground">
-              LAB #3 w siedzibie Dolnośląskiej Izby Gospodarczej.
+              LAB #3 z partnerem edycji, Dolnośląską Izbą Gospodarczą.
             </p>
           </Reveal>
         </div>
@@ -63,7 +63,7 @@ export function Role() {
             render={<Link href="/kontakt?jestem=partner" />}
             nativeButton={false}
             size="lg"
-            className="mt-10 transition-transform hover:-translate-y-0.5"
+            className="mt-10"
           >
             Umów rozmowę o pilotażu
           </Button>

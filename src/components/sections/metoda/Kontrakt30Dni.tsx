@@ -40,7 +40,7 @@ export function Kontrakt30Dni() {
             />
           </div>
           <p className="mt-2 font-mono text-xs text-muted-foreground">
-            Kontrakt 30 Dni podpisany na miejscu, na koniec LAB-u.
+            Wypełniony Kontrakt 30 Dni z jednej z edycji LAB-u.
           </p>
         </Reveal>
 

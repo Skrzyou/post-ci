@@ -47,7 +47,7 @@ export function ZasadyNienaruszalne() {
             />
           </div>
           <p className="mt-2 font-mono text-xs text-muted-foreground">
-            Klinika Problemu. Fakty przed opiniami.
+            Klinika Problemu na ścianie podczas jednej z edycji LAB-u.
           </p>
         </Reveal>
       </div>

@@ -45,7 +45,7 @@ export function GoraLodowa() {
               />
             </div>
             <p className="mt-2 font-mono text-xs text-muted-foreground">
-              Góra Lodowa na ścianie: objawy, struktura, założenia.
+              Góra Lodowa na ścianie podczas LAB-u.
             </p>
           </Reveal>
         </div>

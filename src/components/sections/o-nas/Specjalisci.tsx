@@ -15,7 +15,7 @@ export function Specjalisci() {
             />
           </div>
           <p className="mt-2 font-mono text-xs text-muted-foreground">
-            Praktycy po zakończonej edycji LAB-u.
+            Grupa po zakończonej edycji LAB-u.
           </p>
         </Reveal>
         <Reveal delay={0.08}>
