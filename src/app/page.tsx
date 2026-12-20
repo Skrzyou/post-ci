@@ -7,7 +7,6 @@ import { AktaPostCi } from "@/components/sections/AktaPostCi";
 import { Dowody } from "@/components/sections/Dowody";
 import { JakDziala } from "@/components/sections/JakDziala";
 import { CzyToDlaWas } from "@/components/sections/CzyToDlaWas";
-import { Poufnosc } from "@/components/sections/Poufnosc";
 import { Prowadzacy } from "@/components/sections/Prowadzacy";
 import { FaqHome } from "@/components/sections/FaqHome";
 import { Ekosystem } from "@/components/sections/Ekosystem";
@@ -24,10 +23,9 @@ export default function Home() {
       <Dowody />
       <JakDziala />
       <CzyToDlaWas />
-      <Poufnosc />
+      <CzegoNieRobimyPrzyStole />
       <Prowadzacy />
       <FaqHome />
-      <CzegoNieRobimyPrzyStole />
       <Ekosystem />
       <CtaKoncowe />
     </>
