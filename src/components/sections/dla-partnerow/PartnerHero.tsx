@@ -26,7 +26,7 @@ export function PartnerHero() {
             render={<Link href="/kontakt?jestem=partner" />}
             nativeButton={false}
             size="lg"
-            className="mt-8 transition-transform hover:-translate-y-0.5"
+            className="mt-8"
           >
             Umów rozmowę o pilotażu
           </Button>

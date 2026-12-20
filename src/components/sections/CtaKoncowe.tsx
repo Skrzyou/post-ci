@@ -15,7 +15,6 @@ export function CtaKoncowe() {
               render={<Link href="/kontakt?jestem=firma-lab" />}
               nativeButton={false}
               size="lg"
-              className="transition-transform hover:-translate-y-0.5"
             >
               Zgłoś problem
             </Button>

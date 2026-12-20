@@ -62,7 +62,7 @@ export function LabVsInside() {
                 render={<Link href="/kontakt?jestem=firma-lab" />}
                 nativeButton={false}
                 size="lg"
-                className="mt-8 w-fit transition-transform hover:-translate-y-0.5"
+                className="mt-8 w-fit"
               >
                 Zgłoś firmę na LAB
               </Button>
@@ -89,7 +89,7 @@ export function LabVsInside() {
                 nativeButton={false}
                 size="lg"
                 variant="outline"
-                className="mt-8 w-fit transition-transform hover:-translate-y-0.5"
+                className="mt-8 w-fit"
               >
                 Umów rozmowę o INSIDE
               </Button>

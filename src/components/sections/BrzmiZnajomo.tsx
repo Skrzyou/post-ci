@@ -4,9 +4,9 @@ import { StaggerList } from "@/components/motion/StaggerList";
 
 const zdania = [
   { tekst: "Plan zmienia się kilka razy dziennie.", obrot: "-1.4deg", tlo: "bg-background", przesuniecie: "sm:translate-y-2" },
-  { tekst: "Decyzje wracają do właściciela.", obrot: "1deg", tlo: "bg-accent/10", przesuniecie: "" },
+  { tekst: "Decyzje wracają do właściciela.", obrot: "1deg", tlo: "bg-background", przesuniecie: "" },
   { tekst: "Każdy dział dowozi swoje, a klient dostaje chaos.", obrot: "0.8deg", tlo: "bg-background", przesuniecie: "sm:-translate-y-2" },
-  { tekst: "Problem ma już sześć spotkań i nadal nie ma właściciela.", obrot: "-0.6deg", tlo: "bg-accent/10", przesuniecie: "sm:translate-y-3" },
+  { tekst: "Problem ma już sześć spotkań i nadal nie ma właściciela.", obrot: "-0.6deg", tlo: "bg-background", przesuniecie: "sm:translate-y-3" },
   { tekst: "Nowy sposób pracy działa do pierwszego odstępstwa.", obrot: "1.6deg", tlo: "bg-background", przesuniecie: "" },
 ];
 

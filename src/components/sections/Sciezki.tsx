@@ -20,9 +20,8 @@ export function Sciezki() {
           <Reveal delay={0.08}>
             <div className="flex h-full flex-col justify-between border border-border bg-surface p-8">
               <div>
-                <p className="font-mono text-sm text-accent-text">POST-CI LAB</p>
-                <h3 className="mt-3 text-balance font-heading text-xl font-semibold">
-                  Otwarta edycja partnerska
+                <h3 className="text-balance font-heading text-2xl font-semibold">
+                  POST-CI LAB - otwarta edycja partnerska
                 </h3>
                 <p className="mt-3 text-pretty text-muted-foreground">
                   Dwie firmy. Interdyscyplinarni praktycy. Poufność. Bezpłatny udział zakwalifikowanej
@@ -31,7 +30,7 @@ export function Sciezki() {
               </div>
               <Link
                 href="/dla-firm"
-                className="mt-6 inline-flex w-fit items-center gap-1 border border-foreground px-5 py-3 text-sm font-medium transition-transform hover:-translate-y-0.5"
+                className="mt-6 inline-flex w-fit items-center gap-1 border border-foreground px-5 py-3 text-sm font-medium transition-colors hover:bg-foreground hover:text-background"
               >
                 Poznaj warunki LAB-u
                 <ArrowUpRight className="size-4" />
@@ -42,9 +41,8 @@ export function Sciezki() {
           <Reveal delay={0.16}>
             <div className="flex h-full flex-col justify-between border border-border p-8">
               <div>
-                <p className="font-mono text-sm text-accent-text">POST-CI INSIDE</p>
-                <h3 className="mt-3 text-balance font-heading text-xl font-semibold">
-                  Zamknięta praca wewnątrz jednej firmy
+                <h3 className="text-balance font-heading text-2xl font-semibold">
+                  POST-CI INSIDE - zamknięta praca wewnątrz jednej firmy
                 </h3>
                 <p className="mt-3 text-pretty text-muted-foreground">
                   Właściciel, zarząd lub kilka funkcji. Zespół dobrany do problemu. Pełna poufność.
@@ -53,7 +51,7 @@ export function Sciezki() {
               </div>
               <Link
                 href="/kontakt?jestem=firma-inside"
-                className="mt-6 inline-flex w-fit items-center gap-1 border border-foreground px-5 py-3 text-sm font-medium transition-transform hover:-translate-y-0.5"
+                className="mt-6 inline-flex w-fit items-center gap-1 border border-foreground px-5 py-3 text-sm font-medium transition-colors hover:bg-foreground hover:text-background"
               >
                 Umawiam rozmowę
                 <ArrowUpRight className="size-4" />

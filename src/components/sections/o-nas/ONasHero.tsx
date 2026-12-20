@@ -5,8 +5,7 @@ export function ONasHero() {
     <section className="border-b border-border px-6 py-28">
       <div className="mx-auto max-w-[1100px]">
         <Reveal>
-          <p className="font-mono text-sm text-accent-text">O nas</p>
-          <h1 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight sm:text-5xl md:max-w-[20ch]">
+          <h1 className="text-balance font-heading text-4xl font-semibold leading-tight sm:text-5xl md:max-w-[20ch]">
             Dwie osoby, jeden format
           </h1>
           <p className="mt-6 max-w-[60ch] text-pretty text-lg text-muted-foreground">

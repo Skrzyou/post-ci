@@ -38,7 +38,7 @@ export function WnosiDostaje() {
               render={<Link href="/kontakt?jestem=specjalista" />}
               nativeButton={false}
               size="lg"
-              className="mt-6 transition-transform hover:-translate-y-0.5"
+              className="mt-6"
             >
               Dołącz do koalicji POST-CI
             </Button>

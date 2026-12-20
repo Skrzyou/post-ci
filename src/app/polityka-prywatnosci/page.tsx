@@ -14,8 +14,7 @@ export default function PolitykaPrywatnosciPage() {
   return (
     <section className="px-6 py-28">
       <div className="mx-auto max-w-[760px]">
-        <p className="font-mono text-sm text-accent">Dokument</p>
-        <h1 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight sm:text-5xl">
+        <h1 className="text-balance font-heading text-4xl font-semibold leading-tight sm:text-5xl">
           Polityka prywatności
         </h1>
         <p className="mt-6 text-pretty text-lg text-muted-foreground">

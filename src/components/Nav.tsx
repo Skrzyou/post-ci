@@ -43,7 +43,6 @@ export function Nav() {
           <Button
             render={<Link href="/kontakt?jestem=firma-lab" />}
             nativeButton={false}
-            className="transition-transform hover:-translate-y-0.5"
           >
             Zgłoś problem
           </Button>
@@ -73,7 +72,6 @@ export function Nav() {
               <Button
                 render={<Link href="/kontakt?jestem=firma-lab" />}
                 nativeButton={false}
-                className="transition-transform hover:-translate-y-0.5"
                 onClick={() => setOpen(false)}
               >
                 Zgłoś problem
