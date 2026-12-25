@@ -39,6 +39,14 @@ export function KtoJestKim() {
                 >
                   LinkedIn ↗
                 </Link>
+                <Link
+                  href="https://zhaliniezfolderu.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ml-6 mt-4 inline-block text-sm font-medium text-accent-text hover:underline"
+                >
+                  zhaliniezfolderu.com ↗
+                </Link>
               </div>
             </Reveal>
 
