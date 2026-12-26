@@ -34,6 +34,14 @@ export function Footer() {
             <Link href="/polityka-prywatnosci" className="text-foreground/80 hover:text-foreground">
               Polityka prywatności
             </Link>
+            <Link
+              href="https://fabrykanr0.pl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground/80 hover:text-foreground"
+            >
+              Fabryka nr 0 ↗
+            </Link>
           </nav>
 
           <div className="text-sm text-muted-foreground">
