@@ -10,7 +10,7 @@ export function CtaKoncowe() {
           <h2 className="text-balance font-heading text-2xl font-semibold md:max-w-[30ch]">
             Nie zgłaszaj firmy na kolejne wydarzenie. Zgłoś problem, który wraca.
           </h2>
-          <div className="flex shrink-0 flex-col items-start gap-2">
+          <div className="flex flex-col items-start gap-2">
             <Button
               render={<Link href="/kontakt?jestem=firma-lab" />}
               nativeButton={false}
