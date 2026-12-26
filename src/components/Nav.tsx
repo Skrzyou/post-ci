@@ -30,7 +30,7 @@ export function Nav() {
           POST-CI LAB
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-8 lg:flex">
           {links.map((link) => (
             <Link
               key={link.href}
@@ -41,6 +41,14 @@ export function Nav() {
             </Link>
           ))}
           <Button
+            render={<Link href="https://fabrykanr0.pl" target="_blank" rel="noopener noreferrer" />}
+            nativeButton={false}
+            size="sm"
+            className="bg-highlight text-highlight-foreground hover:bg-highlight/80"
+          >
+            Fabryka nr 0
+          </Button>
+          <Button
             render={<Link href="/kontakt?jestem=firma-lab" />}
             nativeButton={false}
           >
@@ -50,7 +58,7 @@ export function Nav() {
 
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger
-            render={<Button variant="ghost" size="icon" className="md:hidden" aria-label="Otwórz menu" />}
+            render={<Button variant="ghost" size="icon" className="lg:hidden" aria-label="Otwórz menu" />}
           >
             <Menu className="size-5" />
           </SheetTrigger>
@@ -69,6 +77,15 @@ export function Nav() {
                   {link.label}
                 </Link>
               ))}
+              <Button
+                render={<Link href="https://fabrykanr0.pl" target="_blank" rel="noopener noreferrer" />}
+                nativeButton={false}
+                size="sm"
+                onClick={() => setOpen(false)}
+                className="bg-highlight text-highlight-foreground hover:bg-highlight/80"
+              >
+                Fabryka nr 0
+              </Button>
               <Button
                 render={<Link href="/kontakt?jestem=firma-lab" />}
                 nativeButton={false}

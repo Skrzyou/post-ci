@@ -11,6 +11,8 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-accent-text: var(--accent-text);
+  --color-highlight: var(--highlight);
+  --color-highlight-foreground: var(--highlight-foreground);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
@@ -60,6 +62,8 @@
   --accent: #c1502e;            /* AKCENT - rdzawo-pomaranczowy jak farba przemyslowa, tylko tla przyciskow/dekoracje */
   --accent-foreground: #fdfaf5; /* jasny tekst na rdzawym akcencie */
   --accent-text: #a03c20;       /* ciemniejszy wariant akcentu do tekstu na tle --background, kontrast ok. 5.6:1 */
+  --highlight: #ecc862;         /* cieply zolty - tylko przycisk "Fabryka nr 0" w menu */
+  --highlight-foreground: var(--foreground);
   --muted: #ece3d3;
   --muted-foreground: #6b6358;  /* tekst drugorzedny */
   --border: #d8cbb0;            /* linie, ramki */
